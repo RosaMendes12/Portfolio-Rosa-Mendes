@@ -1,4 +1,3 @@
-
 const projetos = [
   {
     id: 1,
@@ -6,7 +5,7 @@ const projetos = [
     categoria: 'Full Stack',
 
     descricao:
-      'Sistema web Full Stack para uma tabacaria, com catálogo de produtos, carrinho de compras, dashboard administrativo, gerenciamento de clientes, produtos e estoque, com integração à API REST em desenvolvimento.',
+      'Projeto acadêmico Full Stack desenvolvido durante a formação no SENAI, com o objetivo de aplicar conhecimentos de desenvolvimento de software na construção de um sistema web para uma tabacaria. O sistema contempla catálogo de produtos, carrinho de compras, dashboard administrativo, gerenciamento de clientes, produtos e estoque, com integração à API REST em desenvolvimento.',
 
     imagem: '/images/Projects/havana/havana-home.webp',
 
@@ -40,7 +39,7 @@ const projetos = [
 
     demo: '',
 
-    status: 'Projeto acadêmico em desenvolvimento'
+    status: 'Projeto acadêmico — SENAI'
   }
 ];
 
