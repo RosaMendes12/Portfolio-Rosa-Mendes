@@ -6,9 +6,24 @@ const projetos = [
     categoria: 'Full Stack',
 
     descricao:
-      'Projeto de sistema web para uma tabacaria, com catálogo de produtos, carrinho de compras, gerenciamento de clientes e desenvolvimento de API REST.',
+      'Sistema web Full Stack para uma tabacaria, com catálogo de produtos, carrinho de compras, dashboard administrativo, gerenciamento de clientes, produtos e estoque, com integração à API REST em desenvolvimento.',
 
-    imagem: '/images/projects/tabacaria-havana.png',
+    imagem: '/images/Projects/havana/havana-home.webp',
+
+    imagens: [
+      {
+        src: '/images/Projects/havana/havana-home.webp',
+        legenda: 'Página inicial'
+      },
+      {
+        src: '/images/Projects/havana/havana-catalogo.webp',
+        legenda: 'Catálogo de produtos'
+      },
+      {
+        src: '/images/Projects/havana/havana-dashboard.webp',
+        legenda: 'Dashboard administrativo'
+      }
+    ],
 
     tecnologias: [
       'Java',
@@ -25,7 +40,7 @@ const projetos = [
 
     demo: '',
 
-    status: 'Projeto acadêmico'
+    status: 'Projeto acadêmico em desenvolvimento'
   }
 ];
 

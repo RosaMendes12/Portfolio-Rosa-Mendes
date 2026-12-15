@@ -1,20 +1,18 @@
-import { useState } from 'react';
+
 import { motion } from 'framer-motion';
 
 import { FaGithub } from 'react-icons/fa';
 
 import {
   ExternalLink,
-  Monitor,
   Code2
 } from 'lucide-react';
+
+import ProjectGallery from './ProjectGallery';
 
 import projetos from '../data/projects';
 
 function ProjectCard({ projeto, index }) {
-
-  const [imagemDisponivel, setImagemDisponivel] =
-    useState(true);
 
   return (
 
@@ -29,36 +27,9 @@ function ProjectCard({ projeto, index }) {
       }}
     >
 
-      {/* Imagem do projeto */}
+      {/* Galeria de imagens do projeto */}
 
-      <div className="project-image">
-
-        {projeto.imagem && imagemDisponivel ? (
-
-          <img
-            src={projeto.imagem}
-            alt={`Tela do projeto ${projeto.nome}`}
-            loading="lazy"
-            onError={() => setImagemDisponivel(false)}
-          />
-
-        ) : (
-
-          <div className="project-placeholder">
-
-            <Monitor size={60} />
-
-            <span>{projeto.nome}</span>
-
-          </div>
-
-        )}
-
-        <span className="project-category">
-          {projeto.categoria}
-        </span>
-
-      </div>
+      <ProjectGallery projeto={projeto} />
 
       {/* Informações do projeto */}
 
